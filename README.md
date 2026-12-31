@@ -5,7 +5,7 @@
 I'm Mohit Sharma, a Machine Learning Engineer from Udaipur, India.
 
 - 🔭 I'm currently working on the SDC (Search, Discovery & Content AI) team at Adobe.
-- 🌱 Exploring intent systems, knowledge graphs, agentic search and evals — how search changes when an agent does the searching. Always up for meaningful collaboration.
+- 🌱 Exploring intent systems, knowledge graphs, agentic search and evals. Always up for meaningful collaboration.
 - ⚡ I care about structure and speed: graphs that record how things relate, and models that answer fast in production.
 - 🤗 Before Adobe, I made new LLMs and VLMs fast for production inference in Text Generation Inference at Hugging Face.
 - 📫 How to reach me: mohit21sharma.ms@gmail.com · [LinkedIn](https://www.linkedin.com/in/mohit21sharmams) · [Portfolio](https://mht-sharma.github.io/)
