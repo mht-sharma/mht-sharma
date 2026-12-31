@@ -13,11 +13,9 @@ I'm **Mohit Sharma**, a machine learning engineer from Udaipur, India.
   - Made them serve fast in production on NVIDIA H100s and AMD MI300Xs
   - Tensor parallelism, FP8 quantization, chunked prefill for VLMs, specialised NVIDIA/AMD kernels
 - **Earlier:**
-  - **Qualcomm, Bangalore** — graph ML, a filed patent, and an ONNX Runtime execution provider for Qualcomm Cloud AI 100 that I created in C++
+  - **Qualcomm, Bangalore** — graph ML, a co-inventor patent, and an ONNX Runtime execution provider for Qualcomm Cloud AI 100 that I created in C++
   - **Siemens** — production computer vision for ADAS and surveillance
 - **Education:** B.Tech CSE, IIT Mandi '19 · KVPY Scholar
-- **Portfolio:** https://mht-sharma.github.io/
-- **Ask my AI assistant:** https://mht-sharma.github.io/ask.html
 
 ---
 
@@ -50,6 +48,7 @@ I'm **Mohit Sharma**, a machine learning engineer from Udaipur, India.
 ### Reach me
 
 - Portfolio: https://mht-sharma.github.io/
+- Ask my AI assistant: https://mht-sharma.github.io/ask.html
 - Hugging Face: https://huggingface.co/mohitsha
 - LinkedIn: https://www.linkedin.com/in/mohit21sharmams
 - Email: mohit21sharma.ms@gmail.com
