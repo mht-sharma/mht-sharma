@@ -15,7 +15,7 @@ I'm **Mohit Sharma**, a machine learning engineer from Udaipur, India.
 - **Earlier:**
   - **Qualcomm, Bangalore** — graph ML, a filed patent, and an ONNX Runtime execution provider for Qualcomm Cloud AI 100 that I created in C++
   - **Siemens** — production computer vision for ADAS and surveillance
-- **Education:** B.Tech CSE, IIT Mandi '19, with a minor in Management · KVPY Scholar
+- **Education:** B.Tech CSE, IIT Mandi '19 · KVPY Scholar
 - **Portfolio:** https://mht-sharma.github.io/
 - **Ask my AI assistant:** https://mht-sharma.github.io/ask.html
 
