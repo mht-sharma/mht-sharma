@@ -5,15 +5,15 @@
 I'm **Mohit Sharma**, a machine learning engineer from Udaipur, India.
 
 - **Currently:** Machine Learning Engineer on the **SDC (Search, Discovery & Content AI) team at Adobe**
-  - I build intent models that work out what a user is asking for
-  - I build knowledge-graph systems that connect content so search finds the right things
-  - I work on agentic search that acts on a request, and the evals that check whether it helped
+  - Intent models that recover the goal behind a short, ambiguous query
+  - Knowledge graphs that connect content, assets and people for search
+  - Agentic search that acts on a request, and evals that judge the result
 - **Before that:** **Hugging Face 🤗** (Sep 2022 – Jul 2025)
-  - Added new LLMs and VLMs — DeepSeek-V3/R1, Gemma 3, LLaMA 4, including 1M+ token context models — to **Text Generation Inference (TGI)**
-  - Made them serve fast in production on NVIDIA H100s and AMD MI300Xs
+  - Brought new LLMs and VLMs — DeepSeek-V3/R1, Gemma 3, LLaMA 4, including 1M+ context models — to **Text Generation Inference (TGI)**
+  - Tuned them for production serving on NVIDIA H100s and AMD MI300Xs
   - Tensor parallelism, FP8 quantization, chunked prefill for VLMs, specialised NVIDIA/AMD kernels
 - **Earlier:**
-  - **Qualcomm, Bangalore** — graph ML, a co-inventor patent, and an ONNX Runtime execution provider for Qualcomm Cloud AI 100 that I created in C++
+  - **Qualcomm, Bangalore** — graph neural networks, a patent, and the ONNX Runtime execution provider for Qualcomm Cloud AI 100, written in C++
   - **Siemens** — production computer vision for ADAS and surveillance
 - **Education:** B.Tech CSE, IIT Mandi '19 · KVPY Scholar
 
@@ -22,11 +22,11 @@ I'm **Mohit Sharma**, a machine learning engineer from Udaipur, India.
 ### Open source contributions
 
 - **Text Generation Inference (TGI)** — Hugging Face's production LLM serving engine, the main alternative to vLLM
-  - New LLM/VLM support for production serving
-  - Inference optimisation: tensor parallelism, Flash/Paged Attention, FP8, chunked prefill
+  - Support for new LLMs and VLMs in production
+  - Tensor parallelism, Flash/Paged Attention, FP8 quantization, chunked prefill
 - **Transformers** — model definitions and inference paths for new architectures
-- **Optimum (with ONNX)** — exporting and optimising models for target hardware
-  - ONNX is the open format/runtime that lets a model run across different chips
+- **Optimum (with ONNX)** — export and optimisation for target hardware
+  - ONNX is the open format and runtime that frees a model from any single chip
 
 ### Patent
 
@@ -43,7 +43,7 @@ I'm **Mohit Sharma**, a machine learning engineer from Udaipur, India.
 ### Talks
 
 - **Deploying Generative AI Models** — Hugging Face × Inferless × Peak XV meetup, Bengaluru, June 2023
-  - Technical deep dive on Optimum for specialised hardware
+  - A technical deep dive on Optimum and specialised hardware
 
 ### Reach me
 
