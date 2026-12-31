@@ -4,11 +4,11 @@
 
 I'm Mohit Sharma, a Machine Learning Engineer from Udaipur, India.
 
-- I'm currently working on the SDC (Search, Discovery & Content AI) team at Adobe.
-- I build intent models and knowledge graphs, agentic search experiences, and evals.
--
-- Before Adobe, I made new LLMs and VLMs, including 1M+ context models, fast for production inference in Text Generation Inference at Hugging Face 🤗; at Qualcomm I was co-inventor on a published GNN patent application and wrote the ONNX Runtime execution provider for Cloud AI 100, and I built production computer vision at Siemens.
-- I studied computer science at IIT Mandi ('19). KVPY Scholar.
+- I'm currently on the SDC (Search, Discovery & Content AI) team at Adobe, building intent models, knowledge graphs, agentic search and evals.
+- I care about two things in ML: structure — graphs that say what things are — and speed — models that answer fast in production.
+- Exploring model architectures, agentic systems and how search should work when an agent does the searching. Always up for meaningful collaboration.
+- Before Adobe, I made new LLMs and VLMs fast for production inference in Text Generation Inference at Hugging Face 🤗.
+- I like explaining how models work, with diagrams. Writing and talks below.
 - Portfolio: https://mht-sharma.github.io/
 
 ---
