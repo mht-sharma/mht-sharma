@@ -1,51 +1,39 @@
-# Hey there
+# hey there
 
-### About me
+### About Me :
 
-I'm **Mohit Sharma**, a machine learning engineer from Udaipur, India.
+I'm Mohit Sharma, a Machine Learning Engineer from Udaipur, India.
 
-- **Currently:** Machine Learning Engineer on the **SDC (Search, Discovery & Content AI) team at Adobe**
-  - Intent models that recover the goal behind a short, ambiguous query
-  - Knowledge graphs that connect content, assets and people for search
-  - Agentic search that acts on a request, and evals that judge the result
-- **Before that:** **Hugging Face 🤗** (Sep 2022 – Jul 2025)
-  - Brought new LLMs and VLMs — DeepSeek-V3/R1, Gemma 3, LLaMA 4, including 1M+ context models — to **Text Generation Inference (TGI)**
-  - Tuned them for production serving on NVIDIA H100s and AMD MI300Xs
-  - Tensor parallelism, FP8 quantization, chunked prefill for VLMs, specialised NVIDIA/AMD kernels
-- **Earlier:**
-  - **Qualcomm, Bangalore** — graph neural networks, a patent, and the ONNX Runtime execution provider for Qualcomm Cloud AI 100, written in C++
-  - **Siemens** — production computer vision for ADAS and surveillance
-- **Education:** B.Tech CSE, IIT Mandi '19 · KVPY Scholar
+- I'm currently working on the SDC (Search, Discovery & Content AI) team at Adobe.
+- I build intent models and knowledge graphs, agentic search experiences, and evals.
+-
+- Before Adobe, I brought new LLMs and VLMs, including 1M+ context models, to Text Generation Inference at Hugging Face 🤗, co-invented a GNN patent and wrote the ONNX Runtime execution provider for Cloud AI 100 at Qualcomm, and built production computer vision at Siemens.
+- I studied computer science at IIT Mandi ('19). KVPY Scholar.
+- Portfolio: https://mht-sharma.github.io/
 
 ---
 
-### Open source contributions
+### Open Source :
 
-- **Text Generation Inference (TGI)** — Hugging Face's production LLM serving engine, the main alternative to vLLM
-  - Support for new LLMs and VLMs in production
-  - Tensor parallelism, Flash/Paged Attention, FP8 quantization, chunked prefill
-- **Transformers** — model definitions and inference paths for new architectures
-- **Optimum (with ONNX)** — export and optimisation for target hardware
-  - ONNX is the open format and runtime that frees a model from any single chip
+- Text Generation Inference (TGI) — new LLM/VLM support, tensor parallelism, FP8 quantization, chunked prefill, NVIDIA/AMD kernels
+- Transformers — model definitions and inference paths
+- Optimum (with ONNX) — export and runtime optimisation
 
-### Patent
+### Patent :
 
-- [Pre-processing for deep neural network compilation using graph neural networks](https://patents.google.com/patent/WO2024253740A1)
-  - WO2024253740A1 · Qualcomm · published 12 Dec 2024 · co-inventor
-  - A GNN embeds a model's computational graph to recommend compiler hyperparameters, instead of brute-force tuning
+- Dec 2024 · [Pre-processing for deep neural network compilation using graph neural networks](https://patents.google.com/patent/WO2024253740A1), WO2024253740A1, Qualcomm
 
-### Writing
+### Writing :
 
 - [Hugging Face on AMD Instinct MI300 GPU](https://huggingface.co/blog/huggingface-amd-mi300)
 - [Introducing the AMD 5th Gen EPYC™ CPU](https://huggingface.co/blog/huggingface-amd-turin)
 - [AMD + Hugging Face: Large Language Models Out-of-the-Box Acceleration with AMD GPU](https://huggingface.co/blog/huggingface-and-optimum-amd)
 
-### Talks
+### Talks :
 
-- **Deploying Generative AI Models** — Hugging Face × Inferless × Peak XV meetup, Bengaluru, June 2023
-  - A technical deep dive on Optimum and specialised hardware
+- Jun 2023 · [Deploying Generative AI Models](https://www.inferless.com/huggingface-inferless-peakxv-generativeaimeetup), Hugging Face × Inferless × Peak XV, Bengaluru
 
-### Reach me
+### Reach Me :
 
 - Portfolio: https://mht-sharma.github.io/
 - Ask my AI assistant: https://mht-sharma.github.io/ask.html
